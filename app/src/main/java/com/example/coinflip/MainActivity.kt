@@ -84,7 +84,7 @@ class MainActivity : Activity() {
             setBackgroundTintList(android.content.res.ColorStateList.valueOf(gold))
             setOnClickListener { flipCoin() }
         }
-        val buttonParams = LinearLayout.LayoutParams(matchWidth(), dp(58)).apply {
+        val buttonParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(58)).apply {
             topMargin = dp(34)
         }
         screen.addView(tossButton, buttonParams)
