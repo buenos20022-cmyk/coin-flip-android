@@ -95,7 +95,7 @@ class MainActivity : Activity() {
             setTextColor(Color.rgb(138, 151, 176))
             gravity = Gravity.CENTER
         }
-        screen.addView(hint, LinearLayout.LayoutParams(matchWidth(), dp(44)))
+        screen.addView(hint, matchWrap())
     }
 
     private fun flipCoin() {
